@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+data/
+*.pkl
+quarantine/*
+logs/*.db
+.ipynb_checkpoints/

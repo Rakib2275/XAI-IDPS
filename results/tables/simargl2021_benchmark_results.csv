@@ -1,0 +1,7 @@
+Model,Features,Accuracy,Balanced_Acc,Precision_W,Recall_W,F1_W,MCC,AUC_ROC,FPR_Pct,Train_Time_s,Infer_Time_s
+LightGBM,All (22),1.0,1.0,1.0,1.0,1.0,1.0,1.0,,0.43,0.076
+RandomForest,All (22),1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.91,0.06
+XGBoost,All (22),1.0,1.0,1.0,1.0,1.0,1.0,1.0,,0.58,0.014
+LightGBM,Top-15 SHAP,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,0.4,0.072
+RandomForest,Top-15 SHAP,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,2.03,0.061
+XGBoost,Top-15 SHAP,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,0.58,0.013

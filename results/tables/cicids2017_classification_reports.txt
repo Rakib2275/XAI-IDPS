@@ -1,0 +1,95 @@
+=== LightGBM | All (84) ===
+              precision    recall  f1-score   support
+
+         Bot     1.0000    1.0000    1.0000      1441
+ Brute Force     0.9986    1.0000    0.9993      2092
+         DoS     0.9999    0.9999    0.9999     81799
+Infiltration     0.9829    0.9926    0.9877     21554
+      Normal     1.0000    1.0000    1.0000    474769
+    PortScan     0.9967    0.9923    0.9945     47720
+  Web Attack     0.9919    0.9951    0.9935       617
+
+    accuracy                         0.9991    629992
+   macro avg     0.9957    0.9971    0.9964    629992
+weighted avg     0.9991    0.9991    0.9991    629992
+
+
+=== RandomForest | All (84) ===
+              precision    recall  f1-score   support
+
+         Bot     1.0000    1.0000    1.0000      1441
+ Brute Force     1.0000    1.0000    1.0000      2092
+         DoS     0.9997    0.9999    0.9998     81799
+Infiltration     0.9678    0.9790    0.9734     21554
+      Normal     1.0000    0.9999    0.9999    474769
+    PortScan     0.9903    0.9855    0.9879     47720
+  Web Attack     0.9903    0.9935    0.9919       617
+
+    accuracy                         0.9981    629992
+   macro avg     0.9926    0.9940    0.9933    629992
+weighted avg     0.9981    0.9981    0.9981    629992
+
+
+=== XGBoost | All (84) ===
+              precision    recall  f1-score   support
+
+         Bot     1.0000    1.0000    1.0000      1441
+ Brute Force     0.9986    1.0000    0.9993      2092
+         DoS     0.9998    0.9999    0.9999     81799
+Infiltration     0.9910    0.9955    0.9933     21554
+      Normal     1.0000    0.9999    1.0000    474769
+    PortScan     0.9980    0.9961    0.9970     47720
+  Web Attack     0.9920    1.0000    0.9960       617
+
+    accuracy                         0.9995    629992
+   macro avg     0.9970    0.9988    0.9979    629992
+weighted avg     0.9995    0.9995    0.9995    629992
+
+
+=== LightGBM | Top-15 SHAP ===
+              precision    recall  f1-score   support
+
+         Bot     1.0000    1.0000    1.0000      1441
+ Brute Force     0.9990    1.0000    0.9995      2092
+         DoS     0.9999    0.9999    0.9999     81799
+Infiltration     0.9806    0.9931    0.9868     21554
+      Normal     0.9999    0.9998    0.9999    474769
+    PortScan     0.9969    0.9922    0.9946     47720
+  Web Attack     0.9361    0.9741    0.9547       617
+
+    accuracy                         0.9990    629992
+   macro avg     0.9875    0.9942    0.9908    629992
+weighted avg     0.9990    0.9990    0.9990    629992
+
+
+=== RandomForest | Top-15 SHAP ===
+              precision    recall  f1-score   support
+
+         Bot     1.0000    1.0000    1.0000      1441
+ Brute Force     0.9986    1.0000    0.9993      2092
+         DoS     0.9999    0.9999    0.9999     81799
+Infiltration     0.9775    0.9838    0.9806     21554
+      Normal     1.0000    0.9996    0.9998    474769
+    PortScan     0.9925    0.9910    0.9918     47720
+  Web Attack     0.8702    0.9887    0.9256       617
+
+    accuracy                         0.9985    629992
+   macro avg     0.9769    0.9947    0.9853    629992
+weighted avg     0.9985    0.9985    0.9985    629992
+
+
+=== XGBoost | Top-15 SHAP ===
+              precision    recall  f1-score   support
+
+         Bot     0.9993    1.0000    0.9997      1441
+ Brute Force     0.9986    1.0000    0.9993      2092
+         DoS     0.9999    0.9999    0.9999     81799
+Infiltration     0.9878    0.9958    0.9918     21554
+      Normal     0.9999    0.9997    0.9998    474769
+    PortScan     0.9982    0.9958    0.9970     47720
+  Web Attack     0.8968    0.9854    0.9390       617
+
+    accuracy                         0.9993    629992
+   macro avg     0.9829    0.9967    0.9895    629992
+weighted avg     0.9993    0.9993    0.9993    629992
+

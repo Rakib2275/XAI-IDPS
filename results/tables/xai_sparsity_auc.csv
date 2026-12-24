@@ -1,0 +1,13 @@
+Dataset,Model,Method,Sparsity_at_0.2,AUC,Rating_Arreche
+CICIDS-2017,LightGBM,SHAP,0.3333,0.6067,Poor
+CICIDS-2017,LightGBM,LIME,0.2,0.64,Poor
+CICIDS-2017,RandomForest,SHAP,0.2,0.6333,Poor
+CICIDS-2017,RandomForest,LIME,0.3333,0.54,Poor
+CICIDS-2017,XGBoost,SHAP,0.4,0.72,Partially Good
+CICIDS-2017,XGBoost,LIME,0.4667,0.68,Partially Good
+RoEduNet-SIMARGL2021,LightGBM,SHAP,0.9333,0.91,Great / Perfect
+RoEduNet-SIMARGL2021,LightGBM,LIME,0.8667,0.84,Great / Perfect
+RoEduNet-SIMARGL2021,RandomForest,SHAP,0.6,0.6933,Partially Good
+RoEduNet-SIMARGL2021,RandomForest,LIME,0.6667,0.7333,Partially Good
+RoEduNet-SIMARGL2021,XGBoost,SHAP,0.9333,0.9,Great / Perfect
+RoEduNet-SIMARGL2021,XGBoost,LIME,0.8667,0.8267,Great / Perfect

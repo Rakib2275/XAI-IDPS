@@ -1,0 +1,65 @@
+=== LightGBM | All (22) ===
+              precision    recall  f1-score   support
+
+         DoS     1.0000    1.0000    1.0000     83355
+    PortScan     1.0000    1.0000    1.0000     54104
+
+    accuracy                         1.0000    137459
+   macro avg     1.0000    1.0000    1.0000    137459
+weighted avg     1.0000    1.0000    1.0000    137459
+
+
+=== RandomForest | All (22) ===
+              precision    recall  f1-score   support
+
+         DoS     1.0000    1.0000    1.0000     83355
+    PortScan     1.0000    1.0000    1.0000     54104
+
+    accuracy                         1.0000    137459
+   macro avg     1.0000    1.0000    1.0000    137459
+weighted avg     1.0000    1.0000    1.0000    137459
+
+
+=== XGBoost | All (22) ===
+              precision    recall  f1-score   support
+
+         DoS     1.0000    1.0000    1.0000     83355
+    PortScan     1.0000    1.0000    1.0000     54104
+
+    accuracy                         1.0000    137459
+   macro avg     1.0000    1.0000    1.0000    137459
+weighted avg     1.0000    1.0000    1.0000    137459
+
+
+=== LightGBM | Top-15 SHAP ===
+              precision    recall  f1-score   support
+
+         DoS     1.0000    1.0000    1.0000     83355
+    PortScan     1.0000    1.0000    1.0000     54104
+
+    accuracy                         1.0000    137459
+   macro avg     1.0000    1.0000    1.0000    137459
+weighted avg     1.0000    1.0000    1.0000    137459
+
+
+=== RandomForest | Top-15 SHAP ===
+              precision    recall  f1-score   support
+
+         DoS     1.0000    1.0000    1.0000     83355
+    PortScan     1.0000    1.0000    1.0000     54104
+
+    accuracy                         1.0000    137459
+   macro avg     1.0000    1.0000    1.0000    137459
+weighted avg     1.0000    1.0000    1.0000    137459
+
+
+=== XGBoost | Top-15 SHAP ===
+              precision    recall  f1-score   support
+
+         DoS     1.0000    1.0000    1.0000     83355
+    PortScan     1.0000    1.0000    1.0000     54104
+
+    accuracy                         1.0000    137459
+   macro avg     1.0000    1.0000    1.0000    137459
+weighted avg     1.0000    1.0000    1.0000    137459
+

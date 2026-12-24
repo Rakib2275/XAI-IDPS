@@ -1,0 +1,17 @@
+[
+  "Dst Port",
+  "Bwd Init Win Bytes",
+  "Bwd Packet Length Std",
+  "Total TCP Flow Time",
+  "Fwd Seg Size Min",
+  "Bwd Packets/s",
+  "Src Port",
+  "FWD Init Win Bytes",
+  "SYN Flag Count",
+  "FIN Flag Count",
+  "Total Bwd packets",
+  "Subflow Fwd Bytes",
+  "Flow IAT Min",
+  "Fwd RST Flags",
+  "Total Length of Fwd Packet"
+]
