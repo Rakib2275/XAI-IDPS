@@ -1,0 +1,15 @@
+flask
+requests
+user-agents
+geoip2
+yara-python
+python-dotenv
+streamlit
+plotly
+pandas
+numpy
+joblib
+shap
+lime
+scapy
+pyclamd
